@@ -2,7 +2,7 @@
 import { ArrowRight, Compass, FileText, GraduationCap, Map, MapPin, MessageCircle, MoveUpRight, Sparkles } from "lucide-react";
 import { Link } from "wouter";
 
-const WHATSAPP_URL = "https://wa.me/92301526110";
+const WHATSAPP_URL = "https://wa.me/923015265110";
 
 const focusCards = [
   { number: "01", icon: Compass, title: "Find internships", body: "See what’s open, what’s remote, and what to send before you apply.", href: "/internships", accent: "bg-[#e4f2ea]" },

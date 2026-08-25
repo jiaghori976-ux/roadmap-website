@@ -1,18 +1,19 @@
 // Civic Editorial reminder: the assistant is a practical marginal note—plain-language answers, emerald signal color, and direct contact escalation.
 import { useMemo, useState } from "react";
+import type { ReactNode } from "react";
 import { Bot, ChevronDown, MessageCircle, Send, X } from "lucide-react";
 
-const WHATSAPP_URL = "https://wa.me/92301526110";
+const WHATSAPP_URL = "https://wa.me/923015265110";
 const EMAIL_URL = "mailto:javeriaghauri2@gmail.com";
 
-type FAQ = { question: string; answer: string };
+type FAQ = { question: string; answer: ReactNode };
 
 const faqs: FAQ[] = [
   { question: "How do I apply for an internship?", answer: "Browse the Internships section, choose a relevant opportunity, and tap Apply Now. Send your updated CV and a brief introduction to our WhatsApp or email so the team can guide you from there." },
   { question: "Are there remote internships available?", answer: "Yes. We feature both on-site opportunities in major cities such as Lahore, Karachi, and Islamabad, as well as fully remote internships." },
   { question: "What scholarships do you offer?", answer: "We guide students toward Merit-Based, Need-Based, HEC, and Women in STEM scholarships. Visit the Scholarships page for guidance on fit, documents, and current deadlines." },
   { question: "What is the minimum CGPA required?", answer: "It varies by program. Most merit-based scholarships ask for a CGPA between 3.0 and 3.5, while need-based scholarships focus more on financial background." },
-  { question: "How can I contact the Raah e Mustaqbil team?", answer: "Reach us on WhatsApp at 0301-526110 or email javeriaghauri2@gmail.com. If you share your question and current stage, the team can point you to the right next step." },
+  { question: "How can I contact the Raah e Mustaqbil team?", answer: <>Reach us on WhatsApp at <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="font-bold text-[#059669] underline decoration-[#9dd9c0] underline-offset-2">+92 301 5265 110</a> or email javeriaghauri2@gmail.com. If you share your question and current stage, the team can point you to the right next step.</> },
 ];
 
 export default function ChatWidget() {

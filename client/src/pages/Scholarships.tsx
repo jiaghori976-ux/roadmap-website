@@ -4,7 +4,7 @@ import { Link } from "wouter";
 import PageIntro from "@/components/PageIntro";
 import { ScholarshipVisual } from "@/components/RouteVisuals";
 
-const WHATSAPP_URL = "https://wa.me/92301526110";
+const WHATSAPP_URL = "https://wa.me/923015265110";
 
 const tracks = [
   { icon: BadgeCheck, label: "Merit-based", body: "For strong academic performance and achievement. Many programs look for a CGPA around 3.0–3.5, but always check the specific brief." },

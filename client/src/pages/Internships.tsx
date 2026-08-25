@@ -5,7 +5,7 @@ import { Link } from "wouter";
 import PageIntro from "@/components/PageIntro";
 import { OpportunityVisual } from "@/components/RouteVisuals";
 
-const WHATSAPP_URL = "https://wa.me/92301526110";
+const WHATSAPP_URL = "https://wa.me/923015265110";
 
 type Opportunity = { title: string; company: string; type: "Remote" | "On-site"; city: string; track: string; duration: string; description: string };
 const opportunities: Opportunity[] = [
@@ -44,7 +44,7 @@ export default function Internships() {
             </article>)}
             {filtered.length === 0 && <div className="border border-dashed border-[#b8d9c7] p-10 text-center"><p className="font-display text-2xl text-[#1f2a2a]">No matching route yet.</p><p className="mt-2 text-sm text-[#687771]">Try another track or send the team a note about what you are looking for.</p></div>}
           </div>
-          <div className="mt-7 flex items-start gap-3 border-l-2 border-[#059669] bg-[#f4f7ef] p-5"><Check className="mt-0.5 size-4 shrink-0 text-[#059669]" /><p className="text-sm leading-6 text-[#5f706a]"><strong className="text-[#334943]">How to apply:</strong> send your updated CV and a brief introduction to <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="font-bold text-[#059669]">WhatsApp (0301-526110)</a> or <a href="mailto:javeriaghauri2@gmail.com" className="font-bold text-[#059669]">javeriaghauri2@gmail.com</a>.</p></div>
+          <div className="mt-7 flex items-start gap-3 border-l-2 border-[#059669] bg-[#f4f7ef] p-5"><Check className="mt-0.5 size-4 shrink-0 text-[#059669]" /><p className="text-sm leading-6 text-[#5f706a]"><strong className="text-[#334943]">How to apply:</strong> send your updated CV and a brief introduction to <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="font-bold text-[#059669]">WhatsApp (+92 301 5265 110)</a> or <a href="mailto:javeriaghauri2@gmail.com" className="font-bold text-[#059669]">javeriaghauri2@gmail.com</a>.</p></div>
         </div>
       </div>
     </section>

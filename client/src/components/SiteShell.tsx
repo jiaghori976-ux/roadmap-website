@@ -4,7 +4,7 @@ import { Link, useLocation } from "wouter";
 import { ArrowUpRight, Mail, Menu, MessageCircle, X } from "lucide-react";
 import ChatWidget from "./ChatWidget";
 
-const WHATSAPP_URL = "https://wa.me/92301526110";
+const WHATSAPP_URL = "https://wa.me/923015265110";
 const EMAIL_URL = "mailto:javeriaghauri2@gmail.com";
 
 const navigation = [
@@ -100,7 +100,7 @@ export default function SiteShell({ children }: { children: ReactNode }) {
           <div>
             <p className="eyebrow text-[#059669]">Reach out</p>
             <div className="mt-4 flex flex-col items-start gap-3 text-sm font-semibold text-[#40524d]">
-              <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[#059669]"><MessageCircle className="size-4" /> 0301-526110</a>
+              <a href={WHATSAPP_URL} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 hover:text-[#059669]"><MessageCircle className="size-4" /> +92 301 5265 110</a>
               <a href={EMAIL_URL} className="inline-flex items-center gap-2 hover:text-[#059669]"><Mail className="size-4" /> javeriaghauri2@gmail.com</a>
             </div>
           </div>
